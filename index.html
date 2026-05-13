@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Birthday</title>
+<link rel="stylesheet" href="style.css"/>
+
+<style>
+body::before{
+  content:"Happy Birthday";
+  position:fixed;
+  top:50%;
+  left:50%;
+  transform:translate(-50%, -50%);
+  font-size:120px;
+  font-weight:700;
+  letter-spacing:6px;
+  color:white;
+  opacity:0.06;
+  z-index:0;
+  pointer-events:none;
+  white-space:nowrap;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="grain"></div>
+
+<!-- replace singer.gif with any png/gif you want -->
+
+<img src="singer.gif" class="singer">
+
+<!-- card 1 -->
+
+<div class="card card1" onclick="this.classList.toggle('flipped')">
+
+  <div class="inner">
+
+    <div class="front image1"style="font-size: 40px; text-align: center; color: rgb(176, 174, 174); display: flex; justify-content: center;align-items: center;">Flippppp</div>
+    
+
+    <div class="back">
+      You are cute. Did you count your face wrinkles today?
+    </div>
+
+  </div>
+
+</div>
+
+<!-- card 2 -->
+
+<div class="card card2" onclick="this.classList.toggle('flipped')">
+
+  <div class="inner">
+
+    <div class="front image2" style="font-size: 40px; text-align: center; color: rgb(176, 174, 174); display: flex; justify-content: center;align-items: center;"><marquee><i>Againnn Flip</i></marquee></div>
+
+    <div class="back">
+      you’re actually funny which is rare these days
+    </div>
+
+  </div>
+
+</div>
+
+<!-- card 3 -->
+
+<div class="card card3" onclick="this.classList.toggle('flipped')">
+
+  <div class="inner">
+
+    <div class="front image3"style="font-size: 40px; text-align: center; color: rgb(176, 174, 174); display: flex; justify-content: center;align-items: center;">the last</div>
+
+    <div class="back">
+      Turning 22 is so fun! Happy Birthdayyyy! 
+    </div>
+
+  </div>
+
+</div>
+
+</body>
+</html>
